@@ -311,15 +311,14 @@ section {
     align-items: center;
 }
 
-.image-circle {
+.image-box {
     position: absolute;
 
-    width: 420px;
+    width: 200px;
     height: 420px;
 
-    border-radius: 50%;
-
-    background: #202020;
+    border-radius: 25%;
+    background-color: #333;
 }
 
 .hero-image img {
