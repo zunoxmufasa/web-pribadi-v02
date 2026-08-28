@@ -25,8 +25,9 @@ menuToggle.addEventListener("click", function () {
 
     navMenu.classList.toggle("show");
 
-});
+    menuToggle.classList.toggle("active");
 
+});
 
 // ================================
 // CLOSE MENU
